@@ -115,15 +115,62 @@ where="libelle_profession like 'Médecin%'"
 
 ---
 
-## Données disponibles
+## Datasets disponibles (32)
 
-Le portail data.ameli.fr publie des données sur :
-- Effectifs et démographie des professionnels de santé
-- Remboursements de soins (actes, médicaments, dispositifs médicaux)
-- Pathologies chroniques et prévalences
-- Consommation médicamenteuse
-- Données hospitalières (PMSI)
-- Arrêts de travail et indemnités journalières
+Liste complète des jeux de données accessibles sur data.ameli.fr, organisée par thème.
+L'identifiant (`dataset_id`) est à utiliser dans les outils `get_dataset_info`, `get_records` et `aggregate_records`.
+
+### Accès aux soins (16 datasets)
+
+| dataset_id | Description | Enregistrements |
+|---|---|---|
+| `couverture-sas` | Couverture territoriale par le service d'accès aux soins — PAR ANNÉE | 480 |
+| `couverture-sas-infra-annuelle` | Couverture territoriale par le service d'accès aux soins — ANNÉE EN COURS | 120 |
+| `contrats-aide-assistantsmed-annuelle` | Dispositif d'aide à l'emploi d'un assistant médical — PAR ANNÉE | 720 |
+| `contrats-aide-assistantsmed-infra-annuelle` | Dispositif d'aide à l'emploi d'un assistant médical — ANNÉE EN COURS | 120 |
+| `file-active-medgen-annuelle` | File active moyenne par spécialité et territoire — PAR ANNÉE | 29 760 |
+| `file-active-medgen-infra-annuelle` | File active moyenne par spécialité et territoire — ANNÉE EN COURS | 3 360 |
+| `medecins-optam-annuelle` | Adhésion à l'Optam/Optam-ACO par spécialité et territoire — PAR ANNÉE | 26 880 |
+| `medecins-optam-infra-annuelle` | Adhésion à l'Optam/Optam-ACO par spécialité et territoire — ANNÉE EN COURS | 3 360 |
+| `medgen-zones-sous-dotees-annuelle` | Installations de médecins généralistes dans les zones sous-dotées — PAR ANNÉE | 600 |
+| `medgen-zones-sous-dotees-infra-annuelle` | Installations de médecins généralistes dans les zones sous-dotées — ANNÉE EN COURS | 120 |
+| `patientele-medecintraitant-generalistes-annuelle` | Patientèle "médecin traitant" moyenne des médecins généralistes — PAR ANNÉE | 1 080 |
+| `patientele-medecintraitant-generalistes-infra-annuelle` | Patientèle "médecin traitant" moyenne des médecins généralistes — ANNÉE EN COURS | 120 |
+| `patients-longueduree-annuelle` | Part de patients en ALD sans médecin traitant — PAR ANNÉE | 847 |
+| `patients-longueduree-infra-annuelle` | Part de patients en ALD sans médecin traitant — ANNÉE EN COURS | 121 |
+| `primo-installes-medgen-annuelle` | Primo-installations en médecine générale — PAR ANNÉE | 1 560 |
+| `primo-installes-medgen-infra-annuelle` | Primo-installations en médecine générale — ANNÉE EN COURS | 120 |
+
+### Professionnels de santé libéraux (8 datasets)
+
+| dataset_id | Description | Enregistrements |
+|---|---|---|
+| `demographie-effectifs-et-les-densites` | Effectif et densité par tranche d'âge, sexe et territoire | 3 456 960 |
+| `demographie-exercices-liberaux` | Effectif par type d'exercice libéral et par territoire | 132 960 |
+| `demographie-secteurs-conventionnels` | Effectif par secteur conventionnel et par territoire | 177 720 |
+| `demographie-ages-moyens-part-des-femmes-part-des-plus-de-60-ans` | Âges moyens, part hommes/femmes par territoire | 554 |
+| `honoraires` | Montants des honoraires par territoire | 66 480 |
+| `honoraires-detailles` | Montants des honoraires par catégorie et par territoire | 1 267 200 |
+| `patientele` | Patientèle par territoire | 40 560 |
+| `prescriptions` | Montants des prescriptions par poste et par territoire | 420 120 |
+
+### Pathologies (3 datasets)
+
+| dataset_id | Description | Enregistrements |
+|---|---|---|
+| `comorbidites` | Comorbidités associées à chaque pathologie | 40 221 |
+| `depenses` | Dépenses remboursées affectées à chaque pathologie | 22 320 |
+| `effectifs` | Effectif de patients par pathologie, sexe, classe d'âge et territoire | 5 216 400 |
+
+### Référentiels (5 datasets)
+
+| dataset_id | Description | Enregistrements |
+|---|---|---|
+| `referentiel-departements` | Référentiel des départements | 110 |
+| `referentiel-regions` | Référentiel des régions | 27 |
+| `referentiel-pathologies` | Référentiel des pathologies | 78 |
+| `referentiel-professions` | Référentiel des professions de santé libérales | 38 |
+| `georef-svg0` | Formes géographiques des départements et régions en SVG | 123 |
 
 ---
 
