@@ -31,7 +31,7 @@ def list_datasets(
     sort: str = "-modified",
     limit: int = DEFAULT_LIMIT,
     offset: int = 0,
-) -> str:
+):
     """
     Liste les jeux de données disponibles sur data.ameli.fr.
 
@@ -69,7 +69,7 @@ def list_datasets(
 
 
 @mcp.tool()
-def get_dataset_info(dataset_id: str) -> str:
+def get_dataset_info(dataset_id: str):
     """
     Retourne les métadonnées complètes d'un dataset (champs, description, licence, etc.).
 
@@ -114,7 +114,7 @@ def get_records(
     order_by: str | None = None,
     limit: int = DEFAULT_LIMIT,
     offset: int = 0,
-) -> str:
+):
     """
     Récupère les enregistrements d'un dataset avec filtres optionnels (syntaxe ODSQL).
 
@@ -151,7 +151,7 @@ def get_records(
 
 
 @mcp.tool()
-def search_datasets(keyword: str, limit: int = 10) -> str:
+def search_datasets(keyword: str, limit: int = 10):
     """
     Recherche des datasets par mot-clé dans le titre et la description.
 
@@ -163,7 +163,7 @@ def search_datasets(keyword: str, limit: int = 10) -> str:
 
 
 @mcp.tool()
-def list_themes() -> str:
+def list_themes():
     """
     Liste les thèmes disponibles sur data.ameli.fr avec le nombre de datasets par thème.
     """
@@ -191,7 +191,7 @@ def aggregate_records(
     group_by: str | None = None,
     order_by: str | None = None,
     limit: int = DEFAULT_LIMIT,
-) -> str:
+):
     """
     Effectue des agrégations (somme, moyenne, compte, etc.) sur les données d'un dataset.
 
